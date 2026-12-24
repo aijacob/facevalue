@@ -1,0 +1,22 @@
+{
+  "name": "facevalue",
+  "version": "1.0.0",
+  "description": "Banknote portrait generator: turn any photo into a vector engraving on a fictional note. Six designs, SVG and PNG, no upload, no AI.",
+  "type": "module",
+  "bin": { "facevalue": "bin/facevalue.js" },
+  "exports": { ".": "./src/index.js", "./decode": "./src/decode.js" },
+  "files": ["src", "bin", "README.md", "LICENSE", "CREDITS.md"],
+  "scripts": {
+    "test": "node --test test/engrave.test.js test/note.test.js test/cli.test.js test/github.test.js",
+    "build": "node scripts/build.js"
+  },
+  "engines": { "node": ">=20.12" },
+  "keywords": ["engraving", "banknote", "banknote-generator", "photo-to-svg", "photo-to-engraving", "currency", "guilloche", "svg", "generative-art", "creative-coding", "line-art", "halftone", "photo-effect", "portrait", "vector", "laser-engraving", "pen-plotter", "github-profile", "github-readme", "avatar", "design", "cli"],
+  "author": "Athul Iyju Jacob <aijacob@oldport.ae> (https://athuliyjujacob.com)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/aijacob/facevalue.git" },
+  "bugs": "https://github.com/aijacob/facevalue/issues",
+  "homepage": "https://aijacob.github.io/facevalue/",
+  "dependencies": { "jpeg-js": "^0.4.4", "pngjs": "^7.0.0" },
+  "devDependencies": { "esbuild": "^0.25.0" }
+}

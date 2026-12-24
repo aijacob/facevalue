@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en" data-ink="moss">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Put your face on money: free photo to banknote engraving | facevalue</title>
+<meta name="description" content="Free banknote portrait generator. Turn any photo into an engraved vector portrait on six fictional notes, then save it as SVG or PNG. No upload, no sign-up.">
+<meta name="author" content="Athul Iyju Jacob">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://aijacob.github.io/facevalue/">
+<meta name="theme-color" content="#14342a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="facevalue">
+<meta property="og:title" content="facevalue: put your face on money">
+<meta property="og:description" content="Turn any photo into an engraved portrait on a fictional banknote. Free, in your browser, saved as SVG or PNG.">
+<meta property="og:image" content="https://aijacob.github.io/facevalue/social.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Put your face on money: a cat and a poet engraved on fictional banknotes">
+<meta property="og:url" content="https://aijacob.github.io/facevalue/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%2314342a'/%3E%3Cpath d='M12 25V8h10v4h-5v3h4v4h-4v6z' fill='%23f4f1e2'/%3E%3C/svg%3E">
+<script type="application/ld+json">/*DATA*/</script>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header>
+  <a class="mark" href="./">facevalue</a>
+  <a class="repo" href="https://github.com/aijacob/facevalue">Source on GitHub</a>
+</header>
+<main>
+  <div class="intro">
+    <h1>Put your face on money</h1>
+    <p>Add a photo and it is engraved in real vector lines, on six fictional notes made for you. The photo stays on your device.</p>
+  </div>
+
+  <div class="stage" id="stage">
+    <img id="note" alt="" draggable="false">
+    <div class="grip" id="grip" tabindex="0" role="group" aria-label="Portrait position. Use the arrow keys to move the photo."></div>
+    <p class="drop" aria-hidden="true">Drop it here</p>
+  </div>
+  <p class="status" id="status" role="status"></p>
+
+  <fieldset class="notes"><legend>Choose a note</legend><div class="strip" id="notes"></div></fieldset>
+
+  <div class="take">
+    <label class="file solid"><input type="file" id="file" accept="image/*">Add a photo</label>
+    <button id="png">Save as PNG</button>
+    <button id="svg">Save as SVG</button>
+    <button id="print">Print a sheet</button>
+    <button id="shuffle">Surprise me</button>
+    <button id="share" hidden>Share</button>
+    <label class="only"><input type="checkbox" id="only"> Just the engraving</label>
+  </div>
+
+  <form id="form" autocomplete="off">
+    <section>
+      <h2>Face</h2>
+      <div class="pair">
+        <div class="samples">Try <button type="button" class="link" data-sample="tennyson">a poet</button> <button type="button" class="link" data-sample="chelsea">a cat</button></div>
+      </div>
+      <div class="field">
+        <label for="user">GitHub username</label>
+        <div class="join"><input id="user" placeholder="octocat" autocapitalize="none" spellcheck="false" maxlength="80"><button type="button" id="fetch">Use</button></div>
+        <small>Your picture, name and star count, straight from GitHub.</small>
+      </div>
+      <div class="field"><label for="zoom">Zoom</label><input type="range" id="zoom" min="0.5" max="4" step="0.02" value="1"></div>
+      <fieldset class="field"><legend>Frame</legend><div class="seg">
+        <label><input type="radio" name="shape" value="oval" checked><span>Oval</span></label>
+        <label><input type="radio" name="shape" value="cutout"><span>Cut out</span></label>
+        <label><input type="radio" name="shape" value="full"><span>Square</span></label></div>
+        <small id="shapehint" hidden>This background is too busy to cut out, so the oval is used instead.</small>
+      </fieldset>
+    </section>
+
+    <section>
+      <h2>Words</h2>
+      <div class="field"><label for="name">Bank of</label><input id="name" maxlength="48"></div>
+      <div class="two">
+        <div class="field"><label for="value">Amount</label><input id="value" maxlength="12" inputmode="text"></div>
+        <div class="field"><label for="unit">Of what</label><input id="unit" maxlength="24"></div>
+      </div>
+      <div class="field"><label for="motto">Small print</label><input id="motto" maxlength="90"></div>
+    </section>
+
+    <section>
+      <h2>Engraving</h2>
+      <fieldset class="field"><legend>Ink</legend><div class="inks" id="inks"></div></fieldset>
+      <div class="field"><label for="lines">Fineness</label><input type="range" id="lines" min="70" max="210" step="2" value="150"></div>
+      <div class="field"><label for="weight">Weight</label><input type="range" id="weight" min="0" max="1" step="0.02" value="0.5"></div>
+      <div class="field"><label for="bend">Bend around the face</label><input type="range" id="bend" min="0" max="1" step="0.02" value="0.55"></div>
+    </section>
+  </form>
+
+  <section class="about">
+    <div>
+      <h2>Photo to engraving, without AI</h2>
+      <p>facevalue is a free banknote portrait generator. It redraws a photo the way currency portraits are engraved: hundreds of fine lines that swell in the shadows, thin out in the light and curve around the face.</p>
+      <p>Behind the portrait sits a guilloche, the woven ornament found on certificates and banknotes. Yours is drawn from the name and amount you type.</p>
+      <p>It is made by <a href="https://athuliyjujacob.com">Athul Iyju Jacob</a>, and the <a href="https://github.com/aijacob/facevalue">source code</a> is open under the MIT licence. There is also a command line version for making notes in bulk.</p>
+    </div>
+    <div>
+      <h2>Questions</h2>
+      <!--FAQ-->
+    </div>
+  </section>
+</main>
+<footer>
+  <p>Made by <a href="https://athuliyjujacob.com">Athul Iyju Jacob</a>. Not legal tender anywhere, sadly.</p>
+</footer>
+<div class="sheet" id="sheet" aria-hidden="true"></div>
+<script>/*SCRIPT*/</script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+[
+  ["How do I turn a photo into a banknote engraving?", "Open the facevalue web app, add a photo, and it is redrawn as engraved lines straight away. Drag the portrait to place it, choose one of six notes and ten inks, then save it as SVG or PNG."],
+  ["Is facevalue free?", "Yes. It is free and open source under the MIT licence, with no account, watermark or limit on how many notes you make."],
+  ["Is my photo uploaded anywhere?", "No. The engraving is drawn in your browser, so the photo stays on your device. The only outside request is to GitHub, and only if you type a GitHub username."],
+  ["Does it use AI?", "No. It is plain geometry: lines that swell where the photo is dark and bend around the shape of the face. The same photo and words always give the same note."],
+  ["Can I get only the engraved portrait, without the banknote?", "Yes. Tick \"Just the engraving\" and save an SVG made of filled vector shapes. It stays sharp at any size and suits labels, packaging, posters, T-shirts and laser engraving."],
+  ["Which photos work best?", "Portraits lit from one side, with the face filling most of the frame. Flat light from the front leaves few shadows to engrave. Pets, statues and objects work too."],
+  ["Can it make real or copied money?", "No. All six designs are original, copy no real currency, and say on the note that it is not legal tender. Rules on printing money-like items differ by country, so check yours before printing."]
+]
