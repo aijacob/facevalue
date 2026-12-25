@@ -11,7 +11,8 @@
 
 <p align="center">
   <a href="https://github.com/aijacob/facevalue/actions/workflows/ci.yml"><img src="https://github.com/aijacob/facevalue/actions/workflows/ci.yml/badge.svg?branch=main" alt="Test status"></a>
-  <a href="https://github.com/aijacob/facevalue/releases"><img src="https://img.shields.io/github/v/release/aijacob/facevalue?color=c79a35" alt="Latest release"></a>
+  <a href="https://aijacob.github.io/facevalue/"><img src="https://img.shields.io/badge/web_app-open-c79a35" alt="Open the web app"></a>
+  <a href="#questions"><img src="https://img.shields.io/badge/photo-stays_on_your_device-14342a" alt="Your photo stays on your device"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-14342a" alt="MIT licence"></a>
 </p>
 
