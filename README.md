@@ -13,6 +13,7 @@
   <a href="https://github.com/aijacob/facevalue/actions/workflows/ci.yml"><img src="https://github.com/aijacob/facevalue/actions/workflows/ci.yml/badge.svg?branch=main" alt="Test status"></a>
   <a href="https://aijacob.github.io/facevalue/"><img src="https://img.shields.io/badge/web_app-open-c79a35" alt="Open the web app"></a>
   <a href="#questions"><img src="https://img.shields.io/badge/photo-stays_on_your_device-14342a" alt="Your photo stays on your device"></a>
+  <a href="https://www.npmjs.com/package/facevalue"><img src="https://img.shields.io/npm/v/facevalue?color=c79a35" alt="npm version"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-14342a" alt="MIT licence"></a>
 </p>
 
@@ -78,7 +79,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - run: npx --yes github:aijacob/facevalue --github ${{ github.repository_owner }} --out facevalue.svg
+      - run: npx --yes facevalue@1 --github ${{ github.repository_owner }} --out facevalue.svg
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - run: |
@@ -103,10 +104,10 @@ Tick "Just the engraving" to leave the note out. You get filled vector shapes th
 Needs Node 20.12 or newer.
 
 ```bash
-npx github:aijacob/facevalue photo.jpg --name "Ada" --value 500 --unit stars
-npx github:aijacob/facevalue --github octocat --note midnight --ink cobalt
-npx github:aijacob/facevalue photo.jpg --all
-npx github:aijacob/facevalue photo.jpg --engraving --lines 200
+npx facevalue photo.jpg --name "Ada" --value 500 --unit stars
+npx facevalue --github octocat --note midnight --ink cobalt
+npx facevalue photo.jpg --all
+npx facevalue photo.jpg --engraving --lines 200
 ```
 
 <details>
@@ -133,7 +134,7 @@ It reads JPG and PNG. The web app reads anything your browser can open.
 <summary><b>Use it from JavaScript</b></summary>
 
 ```bash
-npm install github:aijacob/facevalue
+npm install facevalue
 ```
 
 ```js
