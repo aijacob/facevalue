@@ -5,7 +5,7 @@
   "type": "module",
   "bin": { "facevalue": "bin/facevalue.js" },
   "exports": { ".": "./src/index.js", "./decode": "./src/decode.js" },
-  "files": ["src", "bin", "README.md", "LICENSE", "CREDITS.md"],
+  "files": ["src", "bin", "web/fonts/OFL.txt", "README.md", "LICENSE", "CREDITS.md"],
   "scripts": {
     "test": "node --test test/engrave.test.js test/note.test.js test/cli.test.js test/github.test.js",
     "build": "node scripts/build.js"
