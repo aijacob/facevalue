@@ -5,7 +5,7 @@
   "type": "module",
   "bin": { "facevalue": "bin/facevalue.js" },
   "exports": { ".": "./src/index.js", "./decode": "./src/decode.js" },
-  "files": ["src", "bin", "web/fonts/OFL.txt", "README.md", "LICENSE", "CREDITS.md"],
+  "files": ["src", "bin", "web/fonts/OFL.txt", "README.md", "LICENSE", "NOTICE", "CREDITS.md"],
   "scripts": {
     "test": "node --test test/engrave.test.js test/note.test.js test/cli.test.js test/github.test.js",
     "build": "node scripts/build.js"
@@ -13,7 +13,7 @@
   "engines": { "node": ">=20.12" },
   "keywords": ["engraving", "banknote", "banknote-generator", "photo-to-svg", "photo-to-engraving", "currency", "guilloche", "svg", "generative-art", "creative-coding", "line-art", "halftone", "photo-effect", "portrait", "vector", "laser-engraving", "pen-plotter", "github-profile", "github-readme", "avatar", "design", "cli"],
   "author": "Athul Iyju Jacob <aijacob@oldport.ae> (https://athuliyjujacob.com)",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "repository": { "type": "git", "url": "git+https://github.com/aijacob/facevalue.git" },
   "bugs": "https://github.com/aijacob/facevalue/issues",
   "homepage": "https://aijacob.github.io/facevalue/",

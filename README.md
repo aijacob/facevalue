@@ -14,7 +14,7 @@
   <a href="https://aijacob.github.io/facevalue/"><img src="https://img.shields.io/badge/web_app-open-c79a35" alt="Open the web app"></a>
   <a href="#questions"><img src="https://img.shields.io/badge/photo-stays_on_your_device-14342a" alt="Your photo stays on your device"></a>
   <a href="https://www.npmjs.com/package/facevalue"><img src="https://img.shields.io/npm/v/facevalue?color=c79a35" alt="npm version"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-14342a" alt="MIT licence"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache_2.0-14342a" alt="Apache 2.0 licence"></a>
 </p>
 
 <h3 align="center"><a href="https://aijacob.github.io/facevalue/">Make yours in the browser</a></h3>
@@ -165,7 +165,7 @@ Portraits lit from one side, with the face filling most of the frame. Flat light
 No. The only outside request is to GitHub, and only if you type a GitHub username.
 
 **Is it free to use?**
-Yes, under the MIT licence, with no account, watermark or limit.
+Yes, under the Apache 2.0 licence, with no account, watermark or limit.
 
 **Why did "Cut out" give me an oval?**
 Cutting out needs a plain backdrop that differs from the subject. On anything else it uses the oval.
@@ -178,6 +178,12 @@ No. The designs are original, copy no real currency, and every note says it is n
 
 ## Licence
 
-[MIT](LICENSE), made by [Athul Iyju Jacob](https://athuliyjujacob.com). Pictures and fonts are listed in [CREDITS.md](CREDITS.md).
+[Apache 2.0](LICENSE), made by [Athul Iyju Jacob](https://athuliyjujacob.com). Pictures and fonts are listed in [CREDITS.md](CREDITS.md).
+
+**Using facevalue in your own project?** If you share it or something built on it, keep the [NOTICE](https://github.com/aijacob/facevalue/blob/main/NOTICE) file with it, as the licence asks. A visible credit is optional and always welcome:
+
+```md
+[![Made with facevalue](https://img.shields.io/badge/made_with-facevalue-14342a)](https://github.com/aijacob/facevalue)
+```
 
 If your face looks good on money, a star helps other people find this.

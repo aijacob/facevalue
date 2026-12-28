@@ -14,7 +14,7 @@ Open the facevalue web app, add a photo, and it is redrawn as engraved lines str
 
 ### Is facevalue free?
 
-Yes. It is free and open source under the MIT licence, with no account, watermark or limit on how many notes you make.
+Yes. It is free and open source under the Apache 2.0 licence, with no account, watermark or limit on how many notes you make.
 
 ### Is my photo uploaded anywhere?
 
